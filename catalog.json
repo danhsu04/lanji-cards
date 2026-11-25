@@ -1,5 +1,5 @@
 {
- "version": "2026-11-11",
+ "version": "2026-11-25",
  "presets": [
   {
    "key": "cube",
@@ -825,7 +825,7 @@
    "base": 1,
    "note": "國內外一般 1% 無上限（保費也算）。日韓泰新、美洲、歐洲要在當地實體店刷實體卡或 Apple／Samsung Pay、外幣結帳才有 5%，網購外幣、Suica／PASMO 儲值不算；加碼每期帳單上限 600 點。eco 指定品牌 10%（2026/7/1–12/31）要在帳單上顯示該店名，街口、LINE Pay 等第三方支付不算，加碼每期上限 500 點。1 點＝1 元，300 點起折抵。",
    "src": "https://www.dbs.com.tw/personal-zh/cards/dbs_eco/index.html",
-   "updated": "2026-11-01",
+   "updated": "2026-11-25",
    "rules": [
     {
      "label": "指定地區 5%",
@@ -3195,7 +3195,7 @@
   ]
  },
  "convertMeta": {
-  "checked": "2026-11-02",
+  "checked": "2026-11-25",
   "src": {
    "op711": {
     "name": "7-ELEVEN OPENPOINT 官網 點數交換",
