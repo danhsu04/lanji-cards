@@ -1,5 +1,5 @@
 {
- "version": "2026-11-25",
+ "version": "2026-12-12",
  "presets": [
   {
    "key": "cube",
@@ -127,7 +127,7 @@
   },
   {
    "key": "unicard",
-   "rev": 5,
+   "rev": 6,
    "pointName": "玉山 e point",
    "bank": "玉山",
    "name": "Unicard",
@@ -135,9 +135,9 @@
    "pointValue": 1,
    "base": 1,
    "switch": "monthly",
-   "note": "回饋以「當月最後一天」的方案計算整個月；每月可在玉山Wallet切換 30 次（含改任意選的店家）。一般 1% 需玉山帳戶自動扣繳＋電子帳單，否則 0.3%。UP選每月 149 點（上月刷 3 萬且平均資產 30 萬免費），升級後當月不能切回。帳單上要顯示該特店名稱；行動支付以外的通路多半要刷實體卡（含 Apple／Google／Samsung Pay）。國外實體限指定國家、網購不算。Apple直營店＝Apple 台北101、信義A13 和台灣 Apple Store 線上商城；App Store、iCloud（帳單寫 APPLE.COM/BILL）和國外 Apple Store 不算。台灣中油限直營站；新光三越含 SKM Park；誠品含誠品線上。超商、稅費不回饋。活動期間 2026/7/1–12/31。",
+   "note": "回饋以「當月最後一天」的方案計算整個月；每月可在玉山Wallet切換 30 次（含改任意選的店家）。一般 1% 需玉山帳戶自動扣繳＋電子帳單，否則 0.3%。UP選涵蓋全部百大特店（任意選能選的店家都在裡面），加碼 3.5%、上限 5000 點。UP選月費 149 點，上個月 Unicard 一般消費滿 3 萬、而且玉山帳戶平均總資產滿 30 萬，兩個都達到就免月費（每月 1 號判斷；上月消費在 1–16 號才請款的，符合後退還點數）。升級後當月不能切回簡單選或任意選，之後每月自動續訂。帳單上要顯示該特店名稱；行動支付以外的通路多半要刷實體卡（含 Apple／Google／Samsung Pay）。國外實體限指定國家、網購不算。Apple直營店＝Apple 台北101、信義A13 和台灣 Apple Store 線上商城；App Store、iCloud（帳單寫 APPLE.COM/BILL）和國外 Apple Store 不算。台灣中油限直營站；新光三越含 SKM Park；誠品含誠品線上。超商、稅費不回饋。活動期間 2026/7/1–12/31。",
    "src": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/unicard",
-   "updated": "2026-11-03",
+   "updated": "2026-12-12",
    "compiled": false,
    "plans": [
     {
@@ -675,6 +675,10 @@
      "id": "up",
      "name": "UP選",
      "cost": 149,
+     "costWaive": {
+      "spend": 30000,
+      "assets": 300000
+     },
      "lock": true,
      "rules": [
       {
@@ -687,7 +691,8 @@
       }
      ]
     }
-   ]
+   ],
+   "checkedAt": "2026-12-12"
   },
   {
    "key": "richart",
