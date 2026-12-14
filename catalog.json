@@ -1,9 +1,10 @@
 {
  "version": "2026-12-12",
+ "checkedAt": "2026-12-12T19:44:03+08:00",
  "presets": [
   {
    "key": "cube",
-   "rev": 4,
+   "rev": 5,
    "pointName": "小樹點",
    "bank": "國泰",
    "name": "CUBE 卡",
@@ -11,9 +12,9 @@
    "pointValue": 1,
    "base": 0.3,
    "switch": "daily",
-   "note": "每天只能用一種權益；當天 23:59 前最後切的權益，適用當天 0 點起所有消費（依授權日）。玩數位／樂饗購／趣旅行 3% 需 Level 2（國泰帳戶自動扣繳卡費）。",
-   "src": "https://www.cathaybk.com.tw/cathaybk/promo/event/credit-card/product/CUBE_rights/index.html",
-   "updated": "2026-11-11",
+   "note": "每天只能切換一種權益（每正卡人每日限變更一次）；當天最後切的權益適用當天 0 點起所有消費（依授權日）。玩數位／樂饗購／趣旅行 Level 1 指定消費 2%、Level 2 為 3%（以 CUBE App 繳卡費或申請自動扣繳，皆限本人本行帳戶，次月升級）、Level 3 財富管理貴賓 3.3%；集精選不分等級 2%；一般消費 0.3% 無上限。權益期間 2026/1/1–12/31（台塑家 2026/6/1 起、全支付 2026/4/22 起）；每月指定消費累計以消費日當日信用額度加 NT$50 萬為限，超出部分一般消費 0.3%。另有固定回饋（2026/8/3–12/31 只能切換一次，切換後至 12/31 不得再切其他方案）、JCB冬日遊（2026/12/1–31，限 CUBE JCB 卡）、慶生月（2026/10/1–12/31）、童樂匯（2026/7/1–12/31，限登記未成年子女法定代理人）等方案，通路清單以官網權益方案頁為準。",
+   "src": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list#B001",
+   "updated": "2026-12-12",
    "plans": [
     {
      "id": "digital",
@@ -73,7 +74,9 @@
        "rate": 1.7,
        "keywords": "全支付,PX Pay,PXPay"
       }
-     ]
+     ],
+     "from": "2026-04-22",
+     "to": "2026-12-31"
     },
     {
      "id": "fpg",
@@ -84,7 +87,9 @@
        "rate": 1.7,
        "keywords": "台塑,台亞,福懋,速邁樂,7-ELEVEN,7ELEVEN,全家,萊爾富"
       }
-     ]
+     ],
+     "from": "2026-06-01",
+     "to": "2026-12-31"
     },
     {
      "id": "autumn",
@@ -122,12 +127,61 @@
        "keywords": "MITSUI OUTLET,三井OUTLET,LaLaport,UNIQLO,GU,Trip.com,Klook"
       }
      ]
+    },
+    {
+     "id": "fixed",
+     "name": "固定回饋",
+     "from": "2026-08-03",
+     "to": "2026-12-31",
+     "lock": true,
+     "note": "2026/8/3–12/31 期間只能變更至固定回饋一次，切換後至 2026/12/31 不得再切換其他權益方案；分期付款消費僅 0.3%。",
+     "src": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list#B001",
+     "rules": [
+      {
+       "label": "指定海外消費 2.5%",
+       "rate": 2.2,
+       "fx": true,
+       "keywords": ""
+      },
+      {
+       "label": "一般消費（不含保費）1.2%",
+       "rate": 0.9,
+       "keywords": ""
+      }
+     ]
+    },
+    {
+     "id": "jcb-winter",
+     "name": "JCB冬日遊",
+     "from": "2026-12-01",
+     "to": "2026-12-31",
+     "note": "限 CUBE JCB 信用卡（Visa／Mastercard 僅一般消費 0.3%）；日本指定消費 3.5%、日本四大機場免稅店 4%、日本 IP 專賣店／人氣愛店／餐廳預約平台 5%、海外旅遊規劃 3–5%、國內日系飯店 5%、國內日系購物 3–8%、國內日系美食 3.5–8%。指定通路清單以官網為準，懶記未逐店建關鍵字。",
+     "src": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list#B001",
+     "rules": []
+    },
+    {
+     "id": "birthday",
+     "name": "慶生月",
+     "from": "2026-10-01",
+     "to": "2026-12-31",
+     "note": "指定餐廳 10%、日本指定樂園／遊戲／旅遊 3.5%／10%、歌聲／都會享樂 5%／10%、購物外送 3.5%。指定通路清單以官網為準，懶記未逐店建關鍵字。",
+     "src": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list#B001",
+     "rules": []
+    },
+    {
+     "id": "kids",
+     "name": "童樂匯",
+     "from": "2026-07-01",
+     "to": "2026-12-31",
+     "note": "限登記為未成年子女（2008/6/1 後出生）法定代理人／監護人且親子皆為本行有效存戶；保費／指定私校學費 1%、親子餐廳／育樂／飯店 5%、五感體驗課／嬰幼童品牌官網 10%。指定通路清單以官網為準，懶記未逐店建關鍵字。",
+     "src": "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list#B001",
+     "rules": []
     }
    ]
   },
   {
    "key": "unicard",
-   "rev": 6,
+   "rev": 7,
    "pointName": "玉山 e point",
    "bank": "玉山",
    "name": "Unicard",
@@ -135,7 +189,7 @@
    "pointValue": 1,
    "base": 1,
    "switch": "monthly",
-   "note": "回饋以「當月最後一天」的方案計算整個月；每月可在玉山Wallet切換 30 次（含改任意選的店家）。一般 1% 需玉山帳戶自動扣繳＋電子帳單，否則 0.3%。UP選涵蓋全部百大特店（任意選能選的店家都在裡面），加碼 3.5%、上限 5000 點。UP選月費 149 點，上個月 Unicard 一般消費滿 3 萬、而且玉山帳戶平均總資產滿 30 萬，兩個都達到就免月費（每月 1 號判斷；上月消費在 1–16 號才請款的，符合後退還點數）。升級後當月不能切回簡單選或任意選，之後每月自動續訂。帳單上要顯示該特店名稱；行動支付以外的通路多半要刷實體卡（含 Apple／Google／Samsung Pay）。國外實體限指定國家、網購不算。Apple直營店＝Apple 台北101、信義A13 和台灣 Apple Store 線上商城；App Store、iCloud（帳單寫 APPLE.COM/BILL）和國外 Apple Store 不算。台灣中油限直營站；新光三越含 SKM Park；誠品含誠品線上。超商、稅費不回饋。活動期間 2026/7/1–12/31。",
+   "note": "回饋以「當月最後一天」的方案計算整個月；每月可在玉山Wallet切換 30 次（含改任意選的店家）。一般消費 1% 需同時申辦帳單 e 化＋玉山臺幣帳戶自動扣繳且成功扣繳；僅申辦帳單 e 化為 0.3%。UP選涵蓋全部百大特店（任意選能選的店家都在裡面），加碼 3.5%、上限 5000 點。UP選月費 149 點，上個月 Unicard 刷卡金額滿 3 萬（包含國內外一般消費、稅款、保費、學費、電子票證自動加值，不含分期／預借現金／年費／手續費；消費須次月 17 日前請款）、而且上月玉山平均資產滿 30 萬（臺外幣存款、指定投資資產、有效保單累積已繳保費等，不含玉山證券海外股票／ETF／債），兩個都達到就免月費（每月 1 號判斷；上月消費在 1–16 號才請款的，符合後退還點數或自動升級）。升級後當月不能切回簡單選或任意選，之後每月自動續訂。帳單上要顯示該特店名稱；行動支付以外的通路多半要刷實體卡（含 Apple／Google／Samsung Pay）。國外實體限指定國家、網購不算。Apple直營店＝Apple 台北101、信義A13 和台灣 Apple Store 線上商城；App Store、iCloud（帳單寫 APPLE.COM/BILL）和國外 Apple Store 不算。台灣中油限直營站；新光三越含 SKM Park；誠品含誠品線上。超商、稅費不回饋。活動期間 2026/7/1–12/31。",
    "src": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/unicard",
    "updated": "2026-12-12",
    "compiled": false,
@@ -696,7 +750,7 @@
   },
   {
    "key": "richart",
-   "rev": 3,
+   "rev": 4,
    "planGroup": "taishin",
    "pointName": "台新 Point",
    "bank": "台新",
@@ -705,18 +759,43 @@
    "pointValue": 1,
    "base": 0.3,
    "switch": "daily",
-   "note": "每日限切換一次（所有台新卡合併計算）；當天 23:59 系統留存的方案適用當天所有交易，依商家拋送的消費日判定。3.3% 需 LEVEL 2（台新帳戶自動扣繳）。活動期間 2026/7/1–2027/12/31。",
-   "src": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/future/ab46dfa7-5d88-11f1-b50f-0050568c09e3",
-   "updated": "2026-11-01",
+   "note": "切換權益 7+1 刷：Chill刷（2026/7/8–12/31，指定通路最高 10%）、Pay著刷、天天刷、大筆刷、好饗刷、數趣刷、玩旅刷、假日刷（節假日不限通路 2%）。每日限切換一次（所有台新卡合併計算）；當天 23:59 系統留存的方案適用當天所有交易，依商家拋送的消費日判定。LEVEL 1 核卡消費最高 1.3%；LEVEL 2 設定台新銀行帳戶扣繳台新信用卡帳款，次期帳單結帳後消費享最高 3.8%（Chill刷 10% 另計）。加碼限實體卡（含線上輸入卡號）、台新Pay、Apple Pay、Google 錢包、Samsung Pay；LINE Pay 綁定僅限 Chill刷／Pay著刷／假日刷，全盈+Pay 綁定僅限 Pay著刷／假日刷，街口／台灣pay／My FamiPay／全支付／OPEN錢包／中油Pay 不適用加碼。保費一次付清最高 1.3%。",
+   "src": "https://mkp.taishinbank.com.tw/s/2025/RichartCard_2025/index.html",
+   "updated": "2026-12-12",
    "plans": [
+    {
+     "id": "chill",
+     "name": "Chill刷",
+     "from": "2026-07-08",
+     "to": "2026-12-31",
+     "note": "2026/7/8–12/31 上市；指定通路 10%／5%／3.3%，LINE Pay 綁定消費適用 Chill刷加碼。",
+     "src": "https://mkp.taishinbank.com.tw/s/2025/RichartCard_2025/index.html",
+     "rules": [
+      {
+       "label": "Chill刷歡聚微醺／日常續命 10%",
+       "rate": 9.7,
+       "keywords": "詹記麻辣火鍋,萬客什鍋,海底撈,屋馬燒肉,茶六燒肉堂,新村站著吃,燒肉政宗,碳佐麻里,雞湯大叔,gonna共樂遊,BRUN,不然,CAFE ACME,The Antipodean,貳樓,樂子,Draft Land,臺虎精釀,ABV,Bar TCRC,Bar Home,Phowa,MOONROCK,台灣代駕,Motodomo,50嵐,得正,五桐號,龜記,UG TEA,叮哥茶飲,CAFE!N,%Arabica,COMPOSE COFFEE"
+      },
+      {
+       "label": "Chill刷指定通路 5%",
+       "rate": 4.7,
+       "keywords": "饗饗,INPARADISE,NAGOMI,WEVERSE,K-MONSTAR,微樂客,五大唱片,仙女樹,FANME,NOL,巴哈姆特,BOOK WALKER,Animate,樂天KOBO,Readmoo,讀墨,NETFLIX,Disney+,愛爾達,Pinkoi,好好生醫,POPCARE,營養師輕食,VITABOX,MYPROTEIN,UrMart,Anytime Fitness,健身工廠,World Gym,超核心,Hypercore,KX PILATES,虎鐵健身,17FIT,Adidas,New Balance,PUMA,Onitsuka Tiger,Nike,HOKA,Salomon,lululemon"
+      },
+      {
+       "label": "Chill刷數位外掛 3.3%",
+       "rate": 3,
+       "keywords": "Apple直營,Apple Store,Studio A,Straight A,DJI,Insta360,GoPro,蝦皮,淘寶,酷澎,Uber Eats,UBER EATS"
+      }
+     ]
+    },
     {
      "id": "pay",
      "name": "Pay著刷",
      "rules": [
       {
-       "label": "台新Pay 3.8%",
+       "label": "台新Pay／台新Pay+ 3.8%",
        "rate": 3.5,
-       "keywords": "台新Pay,TaishinPay"
+       "keywords": "台新Pay,TaishinPay,台新Pay+"
       },
       {
        "label": "LINE Pay／全盈+Pay 2.3%",
@@ -780,7 +859,20 @@
        "label": "玩旅刷 3.3%",
        "rate": 3,
        "fx": true,
-       "keywords": "航空,Agoda,Booking,Klook,KKday,Trip.com,Expedia,Hotels.com,旅行社,雄獅,易遊網"
+       "keywords": "航空,中華航空,長榮航空,星宇航空,台灣虎航,國泰航空,華信航空,立榮航空,樂桃航空,阿聯酋航空,亞洲航空,酷航,捷星航空,新加坡航空,日本航空,越捷航空,Uber,Grab,SUICA,ICOCA,PASMO,WOWPASS,AIRSIM,Agoda,Booking,Klook,KKday,Trip.com,Airbnb,Hotels.com,Expedia,旅行社,雄獅,易遊網,東南旅遊,可樂旅遊,長汎假期,五福旅遊,喜鴻假期,易飛旅遊,燦星旅遊,加利利旅行社,鳳凰國際旅行社,山富旅遊,行健旅遊"
+      }
+     ]
+    },
+    {
+     "id": "holiday",
+     "name": "假日刷",
+     "note": "國內節假日不限通路（含保費、含 LINE Pay 及全盈+Pay 綁定）2%；非節假日不適用，懶記以切換當日為準。",
+     "src": "https://mkp.taishinbank.com.tw/s/2025/RichartCard_2025/index.html",
+     "rules": [
+      {
+       "label": "假日刷 2%",
+       "rate": 1.7,
+       "keywords": ""
       }
      ]
     }
@@ -788,16 +880,16 @@
   },
   {
    "key": "esun-ubear",
-   "rev": 2,
+   "rev": 3,
    "pointName": "現金回饋",
    "bank": "玉山",
    "name": "U Bear 卡",
    "unit": "元",
    "pointValue": 1,
    "base": 1,
-   "note": "一般 1% 要同時申辦電子帳單＋玉山帳戶自動扣繳，少一個只有 0.5%。網購 3%（加碼 2% 每期帳單上限 150 元，約 NT$7,500）：銀行看商店刷卡授權時送的「交易型態」，是網路交易就算，不看店名；LINE Pay、街口、全支付等行動支付也算，Apple／Google／Samsung Pay 在實體店不算。懶記看不到交易型態，用店名（網購平台、i郵購、.com.tw…）和付款方式判斷，判斷錯的可在明細手動標「網購」。訂閱 10%（Netflix、ChatGPT、Gemini、Steam、Nintendo、PlayStation，每期上限 100 元）。保費、超商街口、全聯、繳費、速食店通常不回饋。優惠期 2026/9/1–2027/2/28。回饋直接折抵帳單。",
+   "note": "一般 1% 要同時申辦電子帳單＋玉山帳戶自動扣繳且成功扣繳，擇一完成 0.5%。網購 3%（加碼 2% 每期帳單上限 150 元，約 NT$7,500；加碼須綁定帳單 e 化，只有電子帳單未自動扣繳時合計 2.5%）：銀行看商店刷卡授權時送的「交易型態」，是網路交易就算，不看店名；LINE Pay、街口、全支付等行動支付也算，Apple／Google／Samsung Pay 在實體店不算。懶記看不到交易型態，用店名（網購平台、i郵購、.com.tw…）和付款方式判斷，判斷錯的可在明細手動標「網購」。訂閱 10%（Netflix、ChatGPT、Gemini、Steam、Nintendo、PlayStation，每期上限 100 元；不另疊加一般／網購回饋，達上限後該類消費不再回饋；Gemini 須直接綁卡 Google 消費且請款名稱為 Google One 或 Google Services，經 Google Play 購買歸網購）。保費、超商、小額支付平台、指定數位訂閱不列入網購加碼；全聯、繳費、速食店通常不回饋。優惠期 2026/9/1–2027/2/28。回饋直接折抵帳單。",
    "src": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/u-bear",
-   "updated": "2026-11-01",
+   "updated": "2026-12-12",
    "rules": [
     {
      "label": "指定訂閱 10%",
@@ -1434,7 +1526,7 @@
   },
   {
    "key": "sinopac-daway",
-   "rev": 1,
+   "rev": 2,
    "bank": "永豐",
    "name": "DAWAY 卡",
    "unit": "點",
@@ -1443,19 +1535,22 @@
    "base": 0.5,
    "rules": [
     {
-     "label": "LINE Pay 2%",
+     "label": "LINE Pay +1.5%（DAWAY GO）",
      "rate": 1.5,
-     "keywords": "LINE Pay"
+     "keywords": "LINE Pay",
+     "cap": 300,
+     "from": "2026-07-01",
+     "to": "2026-12-31"
     },
     {
-     "label": "海外 2.5%",
+     "label": "國外一般 2.5%",
      "rate": 2,
      "fx": true
     }
    ],
-   "note": "綁 LINE Pay 舊戶最高 2%（新戶 6%）；國內一般回饋未確認，先以 0.5% 計。 整理自比較網站（2026/10–11 查），帳戶扣繳、電子帳單、等級等條件先假設已達成，帶入後請到官網核對。",
-   "src": "https://www.bnext.com.tw/article/89718/2026-recommended-credit-card",
-   "updated": "2026-11-01",
+   "note": "2026/7/1–12/31。國內一般消費 0.5%、國外一般消費 2.5% LINE POINTS 無上限。綁定 LINE Pay 加碼 +1.5%（合計國內 2%／國外最高 10% 含其他活動），每帳單週期上限 300 點，須符合 DAWAY GO 等級：當月帳單結帳月底前完成永豐／京城帳戶自動扣繳＋電子或行動帳單＋永豐網路銀行會員並完成投資屬性問卷，且刷卡前成功綁定 LINE Pay。2026 下半年新戶（從未持有永豐信用卡或停卡滿 6 個月，2026/7/1–12/31 申請核卡）LINE Pay 再加碼 +6%，每帳單週期上限 500 點。",
+   "src": "https://bank.sinopac.com/sinopacbt/personal/credit-card/introduction/bankcard/DAWAY.html",
+   "updated": "2026-12-12",
    "compiled": true
   },
   {
@@ -2591,7 +2686,7 @@
   },
   {
    "key": "sinopac-sport",
-   "rev": 2,
+   "rev": 3,
    "bank": "永豐",
    "name": "SPORT 卡",
    "unit": "點",
@@ -2600,15 +2695,17 @@
    "base": 1,
    "rules": [
     {
-     "label": "行動支付／運動／醫藥／電競 4%",
+     "label": "指定支付／通路 +3%（需達運動目標，合計最高 5%）",
      "rate": 3,
      "keywords": "Apple Pay,Google Pay,Google 錢包,Google Wallet,Samsung Pay,Samsung Wallet,Garmin Pay,World Gym,健身工廠,Curves,可爾姿,台北市運動中心,新北市運動中心,運動中心,Nuli,摩曼頓,超核心,Anytime Fitness,DAZN,喬山,Welltivity,屈臣氏,Watsons,康是美,COSMED,寶雅,POYA,好心肝,杏一,大樹藥局,丁丁藥局,新高橋,App Store,APPLE.COM/BILL,Google Play,GOOGLE PLAY,Nintendo,任天堂,PlayStation,SONY INTERACTIVE,Steam",
-     "cap": 300
+     "cap": 300,
+     "from": "2026-07-01",
+     "to": "2026-12-31"
     }
    ],
-   "note": "2026/7/1–12/31。一般 1% 要電子（或行動）帳單，否則 0.3%。用 Apple／Google／Samsung／Garmin Pay 付款（任何店都算），或在指定運動健身、醫藥保健、電競通路刷卡，加碼 3%，每月上限 300 點（刷 1 萬元），要設定永豐帳戶自動扣繳。另外當月運動 1 萬大卡（或 Apple Watch 畫圈 10 次）全通路再 +1%（每月上限 50 點），懶記看不到運動數據，先不計。回饋次次月折抵。2026 起 Apple 商店、運動用品（NIKE、adidas）不在指定通路，但用 Apple Pay 付仍算。 整理自比較網站（2026/10–11 查），帳戶扣繳、電子帳單、等級等條件先假設已達成，帶入後請到官網核對。",
-   "src": "https://www.beurlife.com/2020/09/sinobank-sport-credit-card.html",
-   "updated": "2026-11-05",
+   "note": "2026/7/1–12/31。基本回饋 1%＝0.3%＋電子化帳單加碼 0.7%（須當月結帳日前設定電子或行動帳單，否則 0.3%）。指定支付／通路加碼 +3% 與運動獎勵 +1%（一般消費、不含保費）都需：下載註冊大咖 DACARD App 串接運動數據、消費當月達 10,000 大卡或 Apple Watch 圓滿畫圈 10 次（卡路里至少 1 大卡）、每 10 天至少開 App 更新一次、次次月初回饋前完成永豐／京城帳戶自動扣繳；達成時一般消費最高 2%、指定支付／通路最高 5%。懶記看不到運動數據，規則只計指定 +3%（合計 4%），運動獎勵 +1% 未計入。回饋次次期帳單／次次月查詢，豐點 1 點＝1 元、每 100 點折抵單位。指定通路：Apple／Google／Samsung／Garmin Pay、運動健身、醫藥保健、電競娛樂（App Store／Google Play 應用程式、Nintendo、PlayStation、Steam）；Apple 商店實體與 NIKE／adidas 不在指定通路。",
+   "src": "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/sportcard.html",
+   "updated": "2026-12-12",
    "compiled": true
   },
   {
@@ -2628,7 +2725,7 @@
   },
   {
    "key": "esun-doctor-infinite",
-   "rev": 2,
+   "rev": 3,
    "bank": "玉山",
    "name": "醫師尊榮無限卡",
    "unit": "元",
@@ -2636,9 +2733,9 @@
    "pointName": "現金回饋",
    "base": 1,
    "rules": [],
-   "note": "國內外一般 1% 現金回饋無上限，直接折抵帳單（2026 全年）。以下要每季登錄才有、先不計：國外實體每季滿 10 萬再 +1%（每季上限 5,000 元）；國內每季滿 10 萬，華航／長榮／星宇／國泰／阿聯酋／高鐵 +2% e point（每季上限 2,000 點）。醫師節活動 10/20–12/20 國內滿 20 萬 +0.8%、滿 50 萬 +1%（要登錄＋玉山帳戶扣繳）。壽險保費登錄再 +0.1%。 ",
+   "note": "國內外一般 1% 現金回饋無上限，直接折抵帳單（2026/1/1–12/31）。以下要登錄才有、先不計：國外實體與指定航空／高鐵活動期間 2026/7/1–12/31、分第三／第四季、每季須重新登錄——國外實體每季滿 10 萬再 +1%（每季上限 5,000 元）；國內每季滿 10 萬，華航／長榮／星宇／國泰／阿聯酋／高鐵 +2% e point（每季上限 2,000 點）。醫師節活動 2026/10/20–12/20 國內滿 20 萬 +0.8%（上限 4,000 點）、滿 50 萬 +1%（上限 8,000 點，擇優每歸戶 1 次，商店須 12/27 前請款；要登錄＋玉山帳戶扣繳）。壽險保費登錄再 +0.1% e point 無上限（2026 全年，國內壽險新臺幣首／續期保費，躉繳／玉山人壽投資型／保費分期 0 利率不適用，須結帳前 3 日登錄）。",
    "src": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/world-card/doctor-infinite-card",
-   "updated": "2026-11-01",
+   "updated": "2026-12-12",
    "compiled": false,
    "perks": [
     {
