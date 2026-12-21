@@ -1,6 +1,6 @@
 {
- "version": "2026-12-12",
- "checkedAt": "2026-12-12T19:44:03+08:00",
+ "version": "2026-12-21",
+ "checkedAt": "2026-12-21T11:55:02+08:00",
  "presets": [
   {
    "key": "cube",
@@ -2686,7 +2686,7 @@
   },
   {
    "key": "sinopac-sport",
-   "rev": 3,
+   "rev": 4,
    "bank": "永豐",
    "name": "SPORT 卡",
    "unit": "點",
@@ -2703,9 +2703,9 @@
      "to": "2026-12-31"
     }
    ],
-   "note": "2026/7/1–12/31。基本回饋 1%＝0.3%＋電子化帳單加碼 0.7%（須當月結帳日前設定電子或行動帳單，否則 0.3%）。指定支付／通路加碼 +3% 與運動獎勵 +1%（一般消費、不含保費）都需：下載註冊大咖 DACARD App 串接運動數據、消費當月達 10,000 大卡或 Apple Watch 圓滿畫圈 10 次（卡路里至少 1 大卡）、每 10 天至少開 App 更新一次、次次月初回饋前完成永豐／京城帳戶自動扣繳；達成時一般消費最高 2%、指定支付／通路最高 5%。懶記看不到運動數據，規則只計指定 +3%（合計 4%），運動獎勵 +1% 未計入。回饋次次期帳單／次次月查詢，豐點 1 點＝1 元、每 100 點折抵單位。指定通路：Apple／Google／Samsung／Garmin Pay、運動健身、醫藥保健、電競娛樂（App Store／Google Play 應用程式、Nintendo、PlayStation、Steam）；Apple 商店實體與 NIKE／adidas 不在指定通路。",
+   "note": "2026/7/1–12/31。基本回饋 1%＝0.3%＋電子化帳單加碼 0.7%（須當月結帳日前設定電子或行動帳單，否則 0.3%）。指定支付／通路加碼 +3% 與運動獎勵 +1%（一般消費、不含保費）都需：下載註冊大咖 DACARD App 串接運動數據、消費當月達 10,000 大卡或 Apple Watch 圓滿畫圈 10 次（卡路里至少 1 大卡）、每 10 天至少開 App 更新一次、次次月初回饋前完成永豐／京城帳戶自動扣繳；達成時一般消費最高 2%、指定支付／通路最高 5%。懶記看不到運動數據，規則只計指定 +3%（合計 4%），運動獎勵 +1% 未計入。回饋次次期帳單／次次月查詢，豐點 1 點＝1 元、每 100 點折抵單位。指定通路：Apple／Google／Samsung／Garmin Pay、運動健身、醫藥保健、電競娛樂（App Store／Google Play 應用程式、Nintendo、PlayStation、Steam）；Apple 商店實體與 NIKE／adidas 不在指定通路。 官網另公告：2027/1/1 起停止受理申辦新卡；2027/1/1–6/30 下載註冊大咖 DACARD APP 並啟用運動數據，刷 SPORT 卡享最高 5% 豐點回饋（2027 年細則以官網為準）。",
    "src": "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/sportcard.html",
-   "updated": "2026-12-12",
+   "updated": "2026-12-21",
    "compiled": true
   },
   {
